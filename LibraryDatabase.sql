@@ -72,4 +72,4 @@ CREATE TABLE Loan (
     CONSTRAINT CK_Loan_Scheduled CHECK (ScheduledReturnDate >= ReleaseDate),
     CONSTRAINT CK_Loan_Actual    CHECK (ActualReturnDate IS NULL OR ActualReturnDate >= ReleaseDate)
 );
-GO
+GO 
